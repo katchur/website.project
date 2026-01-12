@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  border: 2px solid black;
+}
+
+header {
+  height: 10vh;
+  width: 100%;
+  background-color: #f46197;
+  /* padding: 15px; */
+  font-size: xx-large;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  margin-top: 1px;
+  margin-bottom: 1px;
+  border: solid white;
+}
+.nav-header {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  justify-content: space-evenly;
+  align-items: center;
+  color: #000000;
+  font-size: xx-large;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.navbar {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.nav-links {
+  display: flex;
+  height: 100%;
+  width: 200%;
+  justify-content: space-evenly;
+  align-items: center;
+  color: #000000;
+  font-size: xx-large;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  height: 90vh;
+  width: 100vw;
+  background-color: #66c7f4;
+  font-family: "Arimo";
+  /* color: dark; */
+}
+
+.main-img-container {
+  height: 400px;
+  width: 600px;
+  margin-top: 30px;
+}
+
+.main-img {
+  height: 100%;
+  width: 100%;
+  border: 2px solid black;
+}
+
+h1 {
+  width: 40%;
+  text-align: center;
+  margin-top: 30px;
+  font-family: "Lucida Sans Unicode";
+  margin-bottom: 30px;
+}
+
+.main-card {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.main-para {
+  width: 80%;
+  height: 100%;
+  margin: 10em;
+  line-height: 1.3;
+  text-align: center;
+  /* height: 100px; */
+  margin: auto;
+  font-size: auto;
+  /* margin-bottom: 1.6; */
+  font-family: "Arimo";
+  font-weight: 600;
+}
+
+.card-img-container {
+  height: 400px;
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  border: 2px solid black;
+  margin-bottom: 50px;
+}
+
+.card-img {
+  height: 100%;
+  width: 100%;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+footer {
+  height: 10vh;
+  width: 100%;
+  background-color: #f46197;
+  color: #000000;
+  font-size: 25px;
+  margin-top: 1px;
+  margin-bottom: 1px;
+  border: solid white;
+}
+
+.footer-nav {
+  height: 10vh;
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  text-decoration: none;
+}
+.nav-links a,
+.footer-nav a,
+.nav-header a {
+  text-decoration: underline;
+  color: inherit;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.footer-nav a:hover .nav-header a :hover {
+  color: #0d6efd; /* Bootstrap primary color */
+}
